@@ -1,4 +1,4 @@
-# 一体化菜单 ONEMenu · 简体中文分支
+# 游戏管理器（ONEMenu）· 简体中文分支
 
 > 本仓库是上游 [ONElua/ONEMenu-for-PSVita](https://github.com/ONElua/ONEMenu-for-PSVita) 的**下游汉化分支**，默认分支 `main`。
 > 界面、菜单、弹窗、说明文字全部译为简体中文，内置 CJK 字库；功能与上游一致，自带可直接安装的成品 VPK。
@@ -27,7 +27,7 @@ PS Vita / PSTV 上的一体化管理器，可替代 LiveArea 作为游戏启动�
 ## 三、安装
 
 1. 已破解的 PS Vita / PSTV，装 VitaShell，有 HENkaku / Enso 环境。
-2. 下载仓库根目录 `ONEMenu_v3.22（一体化菜单_数据库刷新_简体中文汉化版）.vpk`（或 Release 附件）。
+2. 下载仓库根目录 `ONEMenu_v3.22（游戏管理器_数据库刷新_简体中文汉化版）.vpk`（或 Release 附件）。
 3. 用 VitaShell 的 USB/FTP 把 VPK 拷进机器，任意目录。
 4. VitaShell 中选中 VPK → 叉键 → 安装（需要 Unsafe 模式）。
 5. 回 LiveArea 打开新气泡。旧版直接覆盖安装即可。
@@ -58,5 +58,5 @@ PS Vita / PSTV 上的一体化管理器，可替代 LiveArea 作为游戏启动�
 
 ## 七、文件说明
 
-- `ONEMenu_v3.22（一体化菜单_数据库刷新_简体中文汉化版）.vpk` — 成品，直接安装
+- `ONEMenu_v3.22（游戏管理器_数据库刷新_简体中文汉化版）.vpk` — 成品，直接安装
 - `汉化说明.md` — 汉化范围、字体方案、构建方法
