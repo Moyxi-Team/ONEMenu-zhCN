@@ -1,0 +1,62 @@
+# 一体化菜单 ONEMenu · 简体中文分支
+
+> 本仓库是上游 [ONElua/ONEMenu-for-PSVita](https://github.com/ONElua/ONEMenu-for-PSVita) 的**下游汉化分支**，默认分支 `main`。
+> 界面、菜单、弹窗、说明文字全部译为简体中文，内置 CJK 字库；功能与上游一致，自带可直接安装的成品 VPK。
+
+## 一、这个软件做什么
+
+PS Vita / PSTV 上的一体化管理器，可替代 LiveArea 作为游戏启动器，主要模块：
+
+- **应用管理**：分类浏览 Vita / PSM / PSP / PS1 / Adrenaline 游戏，改气泡标题、备份还原存档、卸载、移动应用
+- **文件管理**：浏览、复制、移动、解压、压缩、重命名、安装 VPK
+- **刷新数据库**：Update DB（不丢气泡布局）/ Rebuild DB（会清空布局，慎用）
+- **主题管理**：下载/安装/切换 ONEMenu 主题与 LiveArea 自定义主题
+- **FTP / USB**：内置文件传输
+- **多媒体**：视频播放、音乐播放、导出多媒体文件
+- **二维码下载**、收藏夹、电源重启关机等
+
+## 二、与上游的区别
+
+| 项目 | 上游原版 | 本中文分支 |
+|---|---|---|
+| 界面语言 | 英文 | 菜单/弹窗/说明 243 条全部简体中文 |
+| 中文显示 | 不支持 | 内置 `cjk.ttf`（精简 CJK 子集，7249 字） |
+| 字体加载 | 系统默认 PVF | `script.lua` 在主题加载后注入 `pcall(font.load → font.setdefault)`，避免被默认字体覆盖 |
+| 功能逻辑 | — | 完全不变，仅汉化 |
+
+## 三、安装
+
+1. 已破解的 PS Vita / PSTV，装 VitaShell，有 HENkaku / Enso 环境。
+2. 下载仓库根目录 `ONEMenu_v3.22（一体化菜单_数据库刷新_简体中文汉化版）.vpk`（或 Release 附件）。
+3. 用 VitaShell 的 USB/FTP 把 VPK 拷进机器，任意目录。
+4. VitaShell 中选中 VPK → 叉键 → 安装（需要 Unsafe 模式）。
+5. 回 LiveArea 打开新气泡。旧版直接覆盖安装即可。
+
+## 四、按键
+
+| 场景 | 按键 |
+|---|---|
+| 菜单导航 | 十字键 / 左摇杆 |
+| 确认 / 执行 | 叉键（X） |
+| 返回 / 取消 | 圆圈键（O） |
+| 子菜单 | 三角键（△） |
+| 关闭 FTP | 开始键（START） |
+
+## 五、重要提醒
+
+- **「更新数据库 / Update DB」不丢气泡分类布局**；**「重建数据库 / Rebuild DB」会清空 `iconlayout` 和你的文件夹分类**，务必分清，别点错。
+- 需要 **Unsafe 模式**；安装 VPK 时若提示高风险，自行确认来源。
+- 本汉化版保留上游的自动更新功能；若更新覆盖了汉化文件，请重新安装本中文版 VPK。
+- 语言文件会在首次运行时复制到 `ux0:data/ONEMENU/lang/`，如需自定义可改那里的 `english_us.txt`。
+
+## 六、来源与许可
+
+- 上游：https://github.com/ONElua/ONEMenu-for-PSVita （release 3.22）
+- 上游许可：Creative Commons Attribution-ShareAlike 4.0（CC BY-SA 4.0）
+- 汉化内容：语言文件全量翻译 + 内置中文字体 + 字体加载适配，详见 [汉化说明.md](汉化说明.md)。
+- 本仓库沿用上游 CC BY-SA 4.0 许可。
+
+## 七、文件说明
+
+- `ONEMenu_v3.22（一体化菜单_数据库刷新_简体中文汉化版）.vpk` — 成品，直接安装
+- `汉化说明.md` — 汉化范围、字体方案、构建方法
