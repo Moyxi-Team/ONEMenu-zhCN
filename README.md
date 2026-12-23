@@ -61,4 +61,18 @@ PS Vita / PSTV 上的一体化管理器，可替代 LiveArea 作为游戏启动�
 ## 七、文件说明
 
 - `ONEMenu_v3.22（游戏管理器_数据库刷新_简体中文汉化版）.vpk` — 成品，直接安装
+- `ONEMenu_汉化主题包_10款.zip` — 实机提取的 10 款主题资源包（136 个文件），用法见 [数据包使用说明.md](数据包使用说明.md)
 - `汉化说明.md` — 汉化范围、字体方案、构建方法
+- `汉化源码/script.lua`、`汉化源码/init.lua`、`汉化源码/system/themes.lua`、`汉化源码/system/lang/english_us.txt` — 汉化与主题修复源码
+
+## 八、主题资源包
+
+`ONEMenu_汉化主题包_10款.zip` 解压后把 `ONEMENU` 文件夹整个拷到 **`ux0:data/`**（即 `ux0:data/ONEMENU/themes/<主题ID>/`），再到「主题管理 → 本地主题」切换。详见 [数据包使用说明.md](数据包使用说明.md)。
+
+VPK 已内置同样的 10 款在线主题库，「在线主题」无需联网即可浏览安装；此包供直接放进 `ux0:data/` 或自定义主题使用。
+
+## 九、源码与增量刷新
+
+- 上游源码：https://github.com/ONElua/ONEMenu-for-PSVita
+- 本汉化分支源码：本仓库 `汉化源码/` 目录（含 `script.lua`、`system/themes.lua`、`system/lang/english_us.txt` 等）。
+- 「更新数据库 / Update DB」为**增量刷新**，保留 `iconlayout.ini` 与文件夹分类布局，不必像 VitaShell/工具箱「重建数据库」那样全量重扫；NoNpDrm 游戏多时省时明显。注意别误点「重建数据库 / Rebuild DB」。
